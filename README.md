@@ -1,5 +1,7 @@
 Analysis and Design of algorithms 
 
+The two files are the same but different VALIDATIONS.
+
 Development of the peg solitaire solver needs several key assumptions to achieve proper
 meaningful output. The binary string program input contains two possible characters: '0' defines
 empty cells and '1' indicates occupied cells. OG34 will work as an input to the peg solitaire solver
